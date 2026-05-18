@@ -57,7 +57,7 @@ flutter run -d windows
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| ![alt text](image.png) |![alt text](image-1.png)|
+| ![代码截图](assets/images/chapter3_1_code.png) | ![运行效果](assets/images/chapter3_1_result.png) |
 
 ### 包含示例
 
@@ -144,7 +144,7 @@ RichText(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-|![alt text](image-3.png)|![alt text](image-2.png) |
+| ![代码截图](assets/images/chapter3_2_code.png) | ![运行效果](assets/images/chapter3_2_result.png) |
 
 ### 包含示例
 
@@ -228,7 +228,7 @@ ElevatedButton(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-|![alt text](image-4.png)| ![alt text](image-5.png)![alt text](image-6.png) |
+| ![代码截图](assets/images/chapter3_3_code.png) | ![运行效果1](assets/images/chapter3_3_result1.png) ![运行效果2](assets/images/chapter3_3_result2.png) |
 
 ### 包含示例
 
@@ -312,7 +312,7 @@ IconButton(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-|![alt text](image-7.png) |![alt text](image-8.png)![alt text](image-9.png)|
+| ![代码截图](assets/images/chapter3_4_code.png) | ![运行效果1](assets/images/chapter3_4_result1.png) ![运行效果2](assets/images/chapter3_4_result2.png) |
 
 ### 包含示例
 
@@ -393,7 +393,7 @@ Switch(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-|![alt text](image-11.png)|![alt text](image-10.png)|
+| ![代码截图](assets/images/chapter3_5_code.png) | ![运行效果](assets/images/chapter3_5_result.png) |
 
 ### 包含示例
 
@@ -505,7 +505,7 @@ Form(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-|![alt text](image-13.png)| ![alt text](image-12.png)|
+| ![代码截图](assets/images/chapter3_6_code.png) | ![运行效果](assets/images/chapter3_6_result.png) |
 
 ### 包含示例
 

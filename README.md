@@ -50,8 +50,8 @@ flutter run -d windows
 
 ### 源码位置
 
-- 主入口：[lib/main.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/main.dart)
-- 文本页面：[lib/pages/text_page.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/pages/text_page.dart)
+- 主入口：[lib/main.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/main.dart)
+- 文本页面：[lib/pages/text_page.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/pages/text_page.dart)
 
 ### 演示效果
 
@@ -138,7 +138,7 @@ RichText(
 
 ### 源码位置
 
-- 按钮页面：[lib/pages/button_page.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/pages/button_page.dart)
+- 按钮页面：[lib/pages/button_page.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/pages/button_page.dart)
 
 ### 演示效果
 
@@ -222,7 +222,7 @@ ElevatedButton(
 
 ### 源码位置
 
-- 图片图标页面：[lib/pages/image_icon_page.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/pages/image_icon_page.dart)
+- 图片图标页面：[lib/pages/image_icon_page.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/pages/image_icon_page.dart)
 
 ### 演示效果
 
@@ -306,7 +306,7 @@ IconButton(
 
 ### 源码位置
 
-- 单选复选框页面：[lib/pages/radio_checkbox_page.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/pages/radio_checkbox_page.dart)
+- 单选复选框页面：[lib/pages/radio_checkbox_page.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/pages/radio_checkbox_page.dart)
 
 ### 演示效果
 
@@ -387,7 +387,7 @@ Switch(
 
 ### 源码位置
 
-- 输入表单页面：[lib/pages/input_form_page.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/pages/input_form_page.dart)
+- 输入表单页面：[lib/pages/input_form_page.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/pages/input_form_page.dart)
 
 ### 演示效果
 
@@ -499,7 +499,7 @@ Form(
 
 ### 源码位置
 
-- 进度页面：[lib/pages/progress_page.dart](file:///C:/Users/licon/Desktop/Flutter_Project/chapter03/lib/pages/progress_page.dart)
+- 进度页面：[lib/pages/progress_page.dart](https://gitee.com/seven-fragrances/chapter03/blob/master/lib/pages/progress_page.dart)
 
 ### 演示效果
 

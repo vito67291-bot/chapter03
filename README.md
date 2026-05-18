@@ -1,18 +1,21 @@
 # Flutter 基础组件演示项目
 
-这是一个基于《Flutter实战》第三章的基础组件演示项目，展示了 Flutter 中常用的基础组件及其用法�?
+这是一个基于《Flutter实战》第三章的基础组件演示项目，展示了 Flutter 中常用的基础组件及其用法。
+
 ## 项目结构
 
 ```
 chapter03/
 ├── lib/
-�?  ├── main.dart                  # 主入口，演示窗口布局
-�?  └── pages/
-�?      ├── text_page.dart           # 3.1 文本及样�?�?      ├── button_page.dart         # 3.2 按钮
-�?      ├── image_icon_page.dart     # 3.3 图片及Icon
-�?      ├── radio_checkbox_page.dart # 3.4 单选开关和复选框
-�?      ├── input_form_page.dart     # 3.5 输入框及表单
-�?      └── progress_page.dart       # 3.6 进度指示�?├── README.md                       # 项目说明文档
+│   ├── main.dart                  # 主入口，演示窗口布局
+│   └── pages/
+│       ├── text_page.dart           # 3.1 文本及样式
+│       ├── button_page.dart         # 3.2 按钮
+│       ├── image_icon_page.dart     # 3.3 图片及Icon
+│       ├── radio_checkbox_page.dart # 3.4 单选开关和复选框
+│       ├── input_form_page.dart     # 3.5 输入框及表单
+│       └── progress_page.dart       # 3.6 进度指示器
+├── README.md                       # 项目说明文档
 └── 其他平台相关文件
 ```
 
@@ -22,24 +25,28 @@ chapter03/
 # 进入项目目录
 cd chapter03
 
-# 运行项目（Chrome�?flutter run -d chrome
+# 运行项目（Chrome）
+flutter run -d chrome
 
-# 运行项目（Windows�?flutter run -d windows
+# 运行项目（Windows）
+flutter run -d windows
 ```
 
 ## 演示窗口布局
 
 演示窗口采用类似文档网站的结构：
 
-- **顶部导航�?*：显示项目标�?- **左侧导航�?*：使�?`NavigationRail` 组件，包�?个导航项
+- **顶部导航栏**：显示项目标题
+- **左侧导航栏**：使用 `NavigationRail` 组件，包含6个导航项
 - **右侧内容区域**：显示当前章节的标题、描述和组件示例
 
 ---
 
-## 3.1 文本及样�?
+## 3.1 文本及样式
+
 ### 实例程序来源
 
-[Flutter实战·第二�?- 3.1 文本及样式](https://book.flutterchina.club/chapter3/text.html)
+[Flutter实战·第二版 - 3.1 文本及样式](https://book.flutterchina.club/chapter3/text.html)
 
 ### 源码位置
 
@@ -50,29 +57,33 @@ cd chapter03
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截�?--> | <!-- 在此处添加运行效果截�?--> |
+| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
 
 ### 包含示例
 
-1. **textAlign 属�?* - 文本左对�?2. **maxLines �?overflow 属�?* - 多行文本与溢出省略号处理
-3. **textScaleFactor 属�?* - 文本缩放�?.5倍）
-4. **TextStyle** - 文本样式设置（蓝色、斜体、红色虚线下划线�?5. **TextSpan** - 富文本展示（多色文字组合�?
+1. **textAlign 属性** - 文本左对齐
+2. **maxLines 和 overflow 属性** - 多行文本与溢出省略号处理
+3. **textScaleFactor 属性** - 文本缩放（1.5倍）
+4. **TextStyle** - 文本样式设置（蓝色、斜体、红色虚线下划线）
+5. **TextSpan** - 富文本展示（多色文字组合）
+
 ### 核心代码
 
 ```dart
-// 1. textAlign 属�?- 文本对齐
+// 1. textAlign 属性 - 文本对齐
 const Text(
   "Hello world",
   textAlign: TextAlign.left,
 ),
 
-// 2. maxLines �?overflow 属�?- 多行与溢出处�?Text(
+// 2. maxLines 和 overflow 属性 - 多行与溢出处理
+Text(
   "Hello world! I'm Jack. " * 4,
   maxLines: 1,
   overflow: TextOverflow.ellipsis,
 ),
 
-// 3. textScaleFactor 属�?- 文本缩放
+// 3. textScaleFactor 属性 - 文本缩放
 const Text(
   "Hello world",
   textScaleFactor: 1.5,
@@ -80,7 +91,7 @@ const Text(
 
 // 4. TextStyle - 文本样式
 const Text(
-  "这是带有样式的文�?,
+  "这是带有样式的文本",
   style: TextStyle(
     color: Colors.blue,
     fontSize: 20,
@@ -92,7 +103,8 @@ const Text(
   ),
 ),
 
-// 5. TextSpan - 富文�?RichText(
+// 5. TextSpan - 富文本
+RichText(
   text: const TextSpan(
     children: [
       TextSpan(
@@ -122,7 +134,7 @@ const Text(
 
 ### 实例程序来源
 
-[Flutter实战·第二�?- 3.2 按钮](https://book.flutterchina.club/chapter3/button.html)
+[Flutter实战·第二版 - 3.2 按钮](https://book.flutterchina.club/chapter3/button.html)
 
 ### 源码位置
 
@@ -132,16 +144,17 @@ const Text(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截�?--> | <!-- 在此处添加运行效果截�?--> |
+| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
 
 ### 包含示例
 
 1. **ElevatedButton** - 浮动按钮
 2. **TextButton** - 文本按钮
 3. **OutlinedButton** - 轮廓按钮
-4. **IconButton** - 图标按钮（心形图标，红色�?5. **带图标的按钮**（发送、添加、分享）
-6. **禁用状态按�?*
-7. **自定义样式按�?*（绿色背景、白色文字、圆角）
+4. **IconButton** - 图标按钮（心形图标，红色）
+5. **带图标的按钮**（发送、添加、分享）
+6. **禁用状态按钮**
+7. **自定义样式按钮**（绿色背景、白色文字、圆角）
 
 ### 核心代码
 
@@ -175,15 +188,17 @@ IconButton(
 ElevatedButton.icon(
   onPressed: () {},
   icon: const Icon(Icons.send),
-  label: const Text('发�?),
+  label: const Text('发送'),
 ),
 
-// 6. 禁用状�?ElevatedButton(
+// 6. 禁用状态
+ElevatedButton(
   onPressed: null,
-  child: const Text('禁用的按�?),
+  child: const Text('禁用的按钮'),
 ),
 
-// 7. 自定义样�?ElevatedButton(
+// 7. 自定义样式
+ElevatedButton(
   onPressed: () {},
   style: ElevatedButton.styleFrom(
     backgroundColor: Colors.green,
@@ -193,7 +208,7 @@ ElevatedButton.icon(
       borderRadius: BorderRadius.circular(8),
     ),
   ),
-  child: const Text('自定义按�?),
+  child: const Text('自定义按钮'),
 ),
 ```
 
@@ -203,7 +218,7 @@ ElevatedButton.icon(
 
 ### 实例程序来源
 
-[Flutter实战·第二�?- 3.3 图片及Icon](https://book.flutterchina.club/chapter3/image.html)
+[Flutter实战·第二版 - 3.3 图片及Icon](https://book.flutterchina.club/chapter3/image.html)
 
 ### 源码位置
 
@@ -213,11 +228,16 @@ ElevatedButton.icon(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截�?--> | <!-- 在此处添加运行效果截�?--> |
+| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
 
 ### 包含示例
 
-1. **Image.network** - 网络图片�?00x150�?2. **图片填充模式对比**（contain、cover、fill�?3. **圆角图片**（圆角半�?2�?4. **Material Design 图标**（home、favorite、settings、email�?5. **自定义图�?*（星星图标，黄色，带阴影�?6. **IconButton**（音量图标，48大小，蓝色）
+1. **Image.network** - 网络图片（200x150）
+2. **图片填充模式对比**（contain、cover、fill）
+3. **圆角图片**（圆角半径12）
+4. **Material Design 图标**（home、favorite、settings、email）
+5. **自定义图标**（星星图标，黄色，带阴影）
+6. **IconButton**（音量图标，48大小，蓝色）
 
 ### 核心代码
 
@@ -282,7 +302,7 @@ IconButton(
 
 ### 实例程序来源
 
-[Flutter实战·第二�?- 3.4 单选开关和复选框](https://book.flutterchina.club/chapter3/switch_checkbox.html)
+[Flutter实战·第二版 - 3.4 单选开关和复选框](https://book.flutterchina.club/chapter3/switch_checkbox.html)
 
 ### 源码位置
 
@@ -292,23 +312,23 @@ IconButton(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截�?--> | <!-- 在此处添加运行效果截�?--> |
+| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
 
 ### 包含示例
 
 1. **RadioListTile** - 性别选择（男/女）
-2. **自定�?Radio**（绿色选中状态）
+2. **自定义 Radio**（绿色选中状态）
 3. **CheckboxListTile** - 同意协议
-4. **多选爱�?*（阅读、运动、音乐）
+4. **多选爱好**（阅读、运动、音乐）
 5. **SwitchListTile** - 开启通知（蓝色）
-6. **自定�?Switch**（深色模式开关）
+6. **自定义 Switch**（深色模式开关）
 
 ### 核心代码
 
 ```dart
 // 1. RadioListTile - 单选框
 RadioListTile(
-  title: const Text('�?),
+  title: const Text('男'),
   value: 'male',
   groupValue: _selectedGender,
   onChanged: (value) {
@@ -316,7 +336,7 @@ RadioListTile(
   },
 ),
 
-// 2. 自定�?Radio
+// 2. 自定义 Radio
 Radio(
   value: 'option1',
   groupValue: _selectedGender,
@@ -335,7 +355,8 @@ CheckboxListTile(
   controlAffinity: ListTileControlAffinity.leading,
 ),
 
-// 4. SwitchListTile - 开�?SwitchListTile(
+// 4. SwitchListTile - 开关
+SwitchListTile(
   title: const Text('开启通知'),
   value: _isSwitched,
   onChanged: (value) {
@@ -345,7 +366,7 @@ CheckboxListTile(
   activeTrackColor: Colors.lightBlueAccent,
 ),
 
-// 5. 自定�?Switch
+// 5. 自定义 Switch
 Switch(
   value: _isSwitched,
   onChanged: (value) {
@@ -362,7 +383,7 @@ Switch(
 
 ### 实例程序来源
 
-[Flutter实战·第二�?- 3.5 输入框及表单](https://book.flutterchina.club/chapter3/input.html)
+[Flutter实战·第二版 - 3.5 输入框及表单](https://book.flutterchina.club/chapter3/input.html)
 
 ### 源码位置
 
@@ -372,11 +393,15 @@ Switch(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截�?--> | <!-- 在此处添加运行效果截�?--> |
+| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
 
 ### 包含示例
 
-1. **TextField** - 用户名输入框（带图标�?2. **密码输入�?*（带密码可见切换�?3. **邮箱输入�?*（email键盘�?4. **数字输入�?*（number键盘�?5. **Form + TextFormField** - 表单验证（邮箱格式、密码长度）
+1. **TextField** - 用户名输入框（带图标）
+2. **密码输入框**（带密码可见切换）
+3. **邮箱输入框**（email键盘）
+4. **数字输入框**（number键盘）
+5. **Form + TextFormField** - 表单验证（邮箱格式、密码长度）
 
 ### 核心代码
 
@@ -384,7 +409,7 @@ Switch(
 // 1. 用户名输入框
 TextField(
   decoration: const InputDecoration(
-    labelText: '用户�?,
+    labelText: '用户名',
     hintText: '请输入用户名',
     prefixIcon: Icon(Icons.person),
     border: OutlineInputBorder(),
@@ -396,7 +421,7 @@ TextField(
   obscureText: _obscureText,
   decoration: InputDecoration(
     labelText: '密码',
-    hintText: '请输入密�?,
+    hintText: '请输入密码',
     prefixIcon: const Icon(Icons.lock),
     suffixIcon: IconButton(
       icon: Icon(
@@ -410,7 +435,8 @@ TextField(
   ),
 ),
 
-// 3. 邮箱输入�?TextField(
+// 3. 邮箱输入框
+TextField(
   keyboardType: TextInputType.emailAddress,
   decoration: const InputDecoration(
     labelText: '邮箱',
@@ -420,11 +446,12 @@ TextField(
   ),
 ),
 
-// 4. 数字输入�?TextField(
+// 4. 数字输入框
+TextField(
   keyboardType: TextInputType.number,
   decoration: const InputDecoration(
     labelText: '年龄',
-    hintText: '请输入年�?,
+    hintText: '请输入年龄',
     prefixIcon: Icon(Icons.numbers),
     border: OutlineInputBorder(),
   ),
@@ -439,12 +466,12 @@ Form(
         keyboardType: TextInputType.emailAddress,
         decoration: const InputDecoration(
           labelText: '邮箱',
-          hintText: '请输入邮�?,
+          hintText: '请输入邮箱',
           border: OutlineInputBorder(),
         ),
         validator: (value) {
           if (value == null || value.isEmpty) {
-            return '请输入邮�?;
+            return '请输入邮箱';
           }
           final emailRegex = RegExp(r'^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$');
           if (!emailRegex.hasMatch(value)) {
@@ -464,10 +491,11 @@ Form(
 
 ---
 
-## 3.6 进度指示�?
+## 3.6 进度指示器
+
 ### 实例程序来源
 
-[Flutter实战·第二�?- 3.6 进度指示器](https://book.flutterchina.club/chapter3/progress.html)
+[Flutter实战·第二版 - 3.6 进度指示器](https://book.flutterchina.club/chapter3/progress.html)
 
 ### 源码位置
 
@@ -477,19 +505,23 @@ Form(
 
 | 代码截图 | 运行效果 |
 |----------|----------|
-| <!-- 在此处添加代码截�?--> | <!-- 在此处添加运行效果截�?--> |
+| <!-- 在此处添加代码截图 --> | <!-- 在此处添加运行效果截图 --> |
 
 ### 包含示例
 
-1. **LinearProgressIndicator** - 不确定进�?2. **LinearProgressIndicator** - 确定进度（可点击开始）
-3. **LinearProgressIndicator** - 自定义颜色（橙色�?4. **CircularProgressIndicator** - 不确定进�?5. **CircularProgressIndicator** - 确定进度（绿色）
+1. **LinearProgressIndicator** - 不确定进度
+2. **LinearProgressIndicator** - 确定进度（可点击开始）
+3. **LinearProgressIndicator** - 自定义颜色（橙色）
+4. **CircularProgressIndicator** - 不确定进度
+5. **CircularProgressIndicator** - 确定进度（绿色）
 6. **CircularProgressIndicator** - 自定义大小和颜色（紫色、红色）
-7. **动画进度指示�?*（循环动画）
+7. **动画进度指示器**（循环动画）
 
 ### 核心代码
 
 ```dart
-// 1. 线性进度条（不确定�?const LinearProgressIndicator();
+// 1. 线性进度条（不确定）
+const LinearProgressIndicator();
 
 // 2. 线性进度条（确定）
 LinearProgressIndicator(
@@ -498,7 +530,8 @@ LinearProgressIndicator(
   color: Colors.blue,
 ),
 
-// 3. 线性进度条（自定义颜色�?LinearProgressIndicator(
+// 3. 线性进度条（自定义颜色）
+LinearProgressIndicator(
   value: 0.6,
   backgroundColor: Colors.yellow[200],
   color: Colors.orange,
@@ -508,20 +541,23 @@ LinearProgressIndicator(
 // 4. 圆形进度条（不确定）
 const CircularProgressIndicator();
 
-// 5. 圆形进度条（确定�?CircularProgressIndicator(
+// 5. 圆形进度条（确定）
+CircularProgressIndicator(
   value: 0.7,
   backgroundColor: Colors.grey[200],
   valueColor: const AlwaysStoppedAnimation<Color>(Colors.green),
 ),
 
-// 6. 圆形进度条（自定义大小和颜色�?CircularProgressIndicator(
+// 6. 圆形进度条（自定义大小和颜色）
+CircularProgressIndicator(
   value: 0.5,
   strokeWidth: 8,
   backgroundColor: Colors.purple[200],
   valueColor: const AlwaysStoppedAnimation<Color>(Colors.purple),
 ),
 
-// 7. 动画进度指示�?AnimatedBuilder(
+// 7. 动画进度指示器
+AnimatedBuilder(
   animation: _animation,
   builder: (context, child) {
     return CircularProgressIndicator(
@@ -534,11 +570,14 @@ const CircularProgressIndicator();
 
 ---
 
-## 使用�?Flutter 版本
+## 使用的 Flutter 版本
 
-本项目使�?Flutter 3.x 版本开发�?
-## 参考文�?
+本项目使用 Flutter 3.x 版本开发。
+
+## 参考文档
+
 本项目基于《Flutter实战》第三章内容：[https://book.flutterchina.club/chapter3/](https://book.flutterchina.club/chapter3/)
 
-## 作�?
+## 作者
+
 Created for Flutter learning purposes.
